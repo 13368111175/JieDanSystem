@@ -1,0 +1,41 @@
+# 构建产物
+build/
+build-*/
+build.ninja
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.exe
+*.dll
+*.lib
+*.obj
+*.a
+*.o
+
+# Qt 自动生成
+*_autogen/
+*_autocfg.cmake
+qrc_*.cpp
+moc_*.cpp
+ui_*.h
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.pro.user
+*.swp
+*.suo
+
+# 日志
+log/
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# 编译配置
+compile_commands.json
+
+# 第三方嵌套仓库
+third_party/ElaWidgetTools/
